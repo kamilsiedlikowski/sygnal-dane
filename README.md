@@ -34,3 +34,8 @@ Opracowanie SYGNAŁU (wybór, połączenie i obliczenia) udostępniamy na licenc
 - Wymiar czasu pracy dotyczy pełnego etatu w podstawowym systemie (8 godzin dziennie, od poniedziałku do piątku).
 
 Błędy i pytania: <https://kamilsiedlikowski.pl/dla-mediow.html>.
+
+
+## Kalendarze dni wolnych na inne lata
+
+Pliki .ics i JSON z dniami wolnymi od pracy na lata 2025–2030 (z generatorem i testami) są w repozytorium [dni-wolne-pl](https://github.com/kamilsiedlikowski/dni-wolne-pl). To repozytorium trzyma dane, tamto – kalendarze.
