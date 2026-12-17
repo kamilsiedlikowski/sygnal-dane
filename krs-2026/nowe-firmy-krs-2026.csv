@@ -1,0 +1,252 @@
+poziom,nazwa,wojewodztwo,nowe_firmy_2026,istniejace_firmy,nowe_na_100_istniejacych,w_likwidacji_wpis_2026,w_upadlosci_wpis_2026,stan_na
+wojewodztwo,dolnośląskie,dolnośląskie,5113,64423,"7,9",1434,195,2026-12-15
+wojewodztwo,kujawsko-pomorskie,kujawsko-pomorskie,1955,25051,"7,8",703,118,2026-12-15
+wojewodztwo,lubelskie,lubelskie,1816,22553,"8,1",575,78,2026-12-15
+wojewodztwo,lubuskie,lubuskie,1124,13925,"8,1",366,61,2026-12-15
+wojewodztwo,łódzkie,łódzkie,2768,33398,"8,3",1000,97,2026-12-15
+wojewodztwo,małopolskie,małopolskie,5313,68296,"7,8",1947,230,2026-12-15
+wojewodztwo,mazowieckie,mazowieckie,18165,255187,"7,1",4918,599,2026-12-15
+wojewodztwo,opolskie,opolskie,822,10053,"8,2",289,57,2026-12-15
+wojewodztwo,podkarpackie,podkarpackie,1855,22209,"8,4",472,103,2026-12-15
+wojewodztwo,podlaskie,podlaskie,1088,13212,"8,2",314,21,2026-12-15
+wojewodztwo,pomorskie,pomorskie,3853,44892,"8,6",1184,166,2026-12-15
+wojewodztwo,śląskie,śląskie,5474,70561,"7,8",2013,351,2026-12-15
+wojewodztwo,świętokrzyskie,świętokrzyskie,772,10333,"7,5",327,48,2026-12-15
+wojewodztwo,warmińsko-mazurskie,warmińsko-mazurskie,1129,12820,"8,8",464,70,2026-12-15
+wojewodztwo,wielkopolskie,wielkopolskie,6217,72233,"8,6",1839,249,2026-12-15
+wojewodztwo,zachodniopomorskie,zachodniopomorskie,1922,24494,"7,8",805,132,2026-12-15
+miasto,Warszawa,mazowieckie,13834,200665,"6,9",3962,482,2026-12-15
+miasto,Kraków,małopolskie,3186,43542,"7,3",1262,129,2026-12-15
+miasto,Wrocław,dolnośląskie,3128,38797,"8,1",942,106,2026-12-15
+miasto,Poznań,wielkopolskie,2879,32477,"8,9",801,112,2026-12-15
+miasto,Gdańsk,pomorskie,1565,17358,"9,0",467,59,2026-12-15
+miasto,Łódź,łódzkie,1426,18360,"7,8",548,47,2026-12-15
+miasto,Katowice,śląskie,1274,15159,"8,4",389,65,2026-12-15
+miasto,Lublin,lubelskie,902,11336,"8,0",266,31,2026-12-15
+miasto,Szczecin,zachodniopomorskie,894,11987,"7,5",347,66,2026-12-15
+miasto,Rzeszów,podkarpackie,731,8306,"8,8",197,39,2026-12-15
+miasto,Gdynia,pomorskie,644,8665,"7,4",219,35,2026-12-15
+miasto,Białystok,podlaskie,640,7676,"8,3",182,9,2026-12-15
+miasto,Bydgoszcz,kujawsko-pomorskie,556,7586,"7,3",203,35,2026-12-15
+miasto,Częstochowa,śląskie,433,4799,"9,0",162,19,2026-12-15
+miasto,Olsztyn,warmińsko-mazurskie,383,4292,"8,9",152,21,2026-12-15
+miasto,Toruń,kujawsko-pomorskie,358,5093,"7,0",159,13,2026-12-15
+miasto,Gorzów Wielkopolski,lubuskie,332,2622,"12,7",76,21,2026-12-15
+miasto,Bielsko-Biała,śląskie,329,5077,"6,5",164,39,2026-12-15
+miasto,Zielona Góra,lubuskie,303,4482,"6,8",104,10,2026-12-15
+miasto,Kielce,świętokrzyskie,293,4641,"6,3",139,20,2026-12-15
+miasto,Gliwice,śląskie,288,4092,"7,0",145,19,2026-12-15
+miasto,Opole,opolskie,276,3657,"7,5",108,15,2026-12-15
+miasto,Radom,mazowieckie,245,2853,"8,6",67,20,2026-12-15
+miasto,Koszalin,zachodniopomorskie,214,2093,"10,2",86,7,2026-12-15
+miasto,Dąbrowa Górnicza,śląskie,196,1879,"10,4",42,10,2026-12-15
+miasto,Piaseczno,mazowieckie,182,2736,"6,7",37,12,2026-12-15
+miasto,Sosnowiec,śląskie,171,2570,"6,7",57,13,2026-12-15
+miasto,Tychy,śląskie,162,2565,"6,3",67,14,2026-12-15
+miasto,Kalisz,wielkopolskie,158,1828,"8,6",49,3,2026-12-15
+miasto,Bytom,śląskie,126,1788,"7,0",56,9,2026-12-15
+miasto,Ostrów Wielkopolski,wielkopolskie,125,1219,"10,3",27,4,2026-12-15
+miasto,Wólka Kosowska,mazowieckie,120,2715,"4,4",13,2,2026-12-15
+miasto,Tarnów,małopolskie,119,1884,"6,3",47,17,2026-12-15
+miasto,Pruszków,mazowieckie,117,2031,"5,8",19,3,2026-12-15
+miasto,Rybnik,śląskie,117,1843,"6,3",51,9,2026-12-15
+miasto,Nowy Sącz,małopolskie,116,1432,"8,1",48,9,2026-12-15
+miasto,Słupsk,pomorskie,114,1195,"9,5",39,5,2026-12-15
+miasto,Zabrze,śląskie,110,1685,"6,5",54,11,2026-12-15
+miasto,Ruda Śląska,śląskie,107,1244,"8,6",31,6,2026-12-15
+miasto,Jelenia Góra,dolnośląskie,105,1342,"7,8",25,6,2026-12-15
+miasto,Sopot,pomorskie,99,1904,"5,2",66,8,2026-12-15
+miasto,Elbląg,warmińsko-mazurskie,99,1277,"7,8",46,7,2026-12-15
+miasto,Chorzów,śląskie,98,1755,"5,6",55,12,2026-12-15
+miasto,Węgrzce,małopolskie,98,309,"31,7",6,1,2026-12-15
+miasto,Mysłowice,śląskie,98,1076,"9,1",28,9,2026-12-15
+miasto,Biała Podlaska,lubelskie,94,1289,"7,3",32,4,2026-12-15
+miasto,Płock,mazowieckie,94,1654,"5,7",40,2,2026-12-15
+miasto,Legnica,dolnośląskie,94,1721,"5,5",37,9,2026-12-15
+miasto,Marki,mazowieckie,94,1176,"8,0",19,4,2026-12-15
+miasto,Grodzisk Mazowiecki,mazowieckie,92,814,"11,3",19,1,2026-12-15
+miasto,Pruszcz Gdański,pomorskie,92,909,"10,1",22,4,2026-12-15
+miasto,Grudziądz,kujawsko-pomorskie,90,950,"9,5",27,6,2026-12-15
+miasto,Leszno,wielkopolskie,87,1407,"6,2",35,7,2026-12-15
+miasto,Ząbki,mazowieckie,85,968,"8,8",11,1,2026-12-15
+miasto,Jabłonowo,mazowieckie,84,1112,"7,6",2,0,2026-12-15
+miasto,Jaworzno,śląskie,82,1083,"7,6",35,5,2026-12-15
+miasto,Konin,wielkopolskie,82,1144,"7,2",26,2,2026-12-15
+miasto,Mikołów,śląskie,82,1062,"7,7",33,6,2026-12-15
+miasto,Pabianice,łódzkie,81,852,"9,5",36,2,2026-12-15
+miasto,Będzin,śląskie,78,864,"9,0",29,6,2026-12-15
+miasto,Tarnowskie Góry,śląskie,77,1176,"6,5",42,6,2026-12-15
+miasto,Siedlce,mazowieckie,76,979,"7,8",19,3,2026-12-15
+miasto,Legionowo,mazowieckie,73,867,"8,4",20,2,2026-12-15
+miasto,Mielec,podkarpackie,71,854,"8,3",19,4,2026-12-15
+miasto,Włocławek,kujawsko-pomorskie,68,979,"6,9",38,7,2026-12-15
+miasto,Piotrków Trybunalski,łódzkie,68,799,"8,5",26,4,2026-12-15
+miasto,Nowy Dwór Mazowiecki,mazowieckie,68,538,"12,6",8,0,2026-12-15
+miasto,Pniewy,wielkopolskie,65,239,"27,2",5,0,2026-12-15
+miasto,Lubin,dolnośląskie,64,770,"8,3",18,3,2026-12-15
+miasto,Przemyśl,podkarpackie,64,1054,"6,1",11,1,2026-12-15
+miasto,Rumia,pomorskie,64,681,"9,4",11,3,2026-12-15
+miasto,Knurów,śląskie,62,719,"8,6",2,1,2026-12-15
+miasto,Puławy,lubelskie,61,637,"9,6",22,0,2026-12-15
+miasto,Kołobrzeg,zachodniopomorskie,61,815,"7,5",21,2,2026-12-15
+miasto,Jabłonna,mazowieckie,60,308,"19,5",4,0,2026-12-15
+miasto,Tczew,pomorskie,59,646,"9,1",21,1,2026-12-15
+miasto,Żory,śląskie,59,848,"7,0",25,4,2026-12-15
+miasto,Piła,wielkopolskie,59,918,"6,4",37,4,2026-12-15
+miasto,Wołomin,mazowieckie,57,614,"9,3",7,1,2026-12-15
+miasto,Krosno,podkarpackie,56,707,"7,9",29,4,2026-12-15
+miasto,Reda,pomorskie,56,472,"11,9",12,1,2026-12-15
+miasto,Wałbrzych,dolnośląskie,55,951,"5,8",15,5,2026-12-15
+miasto,Swarzędz,wielkopolskie,53,594,"8,9",20,1,2026-12-15
+miasto,Świdnica,dolnośląskie,53,952,"5,6",18,2,2026-12-15
+miasto,Piekary Śląskie,śląskie,53,638,"8,3",12,1,2026-12-15
+miasto,Cieszyn,śląskie,52,705,"7,4",16,6,2026-12-15
+miasto,Tomaszów Mazowiecki,łódzkie,52,662,"7,9",18,1,2026-12-15
+miasto,Siemianowice Śląskie,śląskie,52,710,"7,3",25,4,2026-12-15
+miasto,Wodzisław Śląski,śląskie,51,611,"8,3",24,1,2026-12-15
+miasto,Józefów,mazowieckie,51,587,"8,7",15,1,2026-12-15
+miasto,Nysa,opolskie,50,464,"10,8",12,2,2026-12-15
+miasto,Gniezno,wielkopolskie,50,794,"6,3",25,3,2026-12-15
+miasto,Łomianki,mazowieckie,50,1013,"4,9",20,4,2026-12-15
+miasto,Stargard,zachodniopomorskie,49,694,"7,1",17,3,2026-12-15
+miasto,Mława,mazowieckie,49,356,"13,8",7,0,2026-12-15
+miasto,Bochnia,małopolskie,48,479,"10,0",14,0,2026-12-15
+miasto,Sanok,podkarpackie,48,465,"10,3",12,3,2026-12-15
+miasto,Wieliczka,małopolskie,48,688,"7,0",25,2,2026-12-15
+miasto,Kędzierzyn-Koźle,opolskie,47,607,"7,7",16,4,2026-12-15
+miasto,Suwałki,podlaskie,47,687,"6,8",12,1,2026-12-15
+miasto,Suchy Las,wielkopolskie,47,661,"7,1",16,0,2026-12-15
+miasto,Sieradz,łódzkie,46,454,"10,1",12,1,2026-12-15
+miasto,Konstancin-Jeziorna,mazowieckie,46,676,"6,8",12,0,2026-12-15
+miasto,Chełm,lubelskie,46,705,"6,5",24,3,2026-12-15
+miasto,Żyrardów,mazowieckie,46,534,"8,6",9,0,2026-12-15
+miasto,Dębica,podkarpackie,45,598,"7,5",12,5,2026-12-15
+miasto,Luboń,wielkopolskie,45,774,"5,8",10,2,2026-12-15
+miasto,Skierniewice,łódzkie,45,548,"8,2",14,2,2026-12-15
+miasto,Głogów,dolnośląskie,44,528,"8,3",12,3,2026-12-15
+miasto,Oleśnica,dolnośląskie,44,611,"7,2",8,1,2026-12-15
+miasto,Inowrocław,kujawsko-pomorskie,44,716,"6,1",19,11,2026-12-15
+miasto,Otwock,mazowieckie,43,693,"6,2",9,1,2026-12-15
+miasto,Skawina,małopolskie,43,606,"7,1",18,4,2026-12-15
+miasto,Oświęcim,małopolskie,43,541,"7,9",17,4,2026-12-15
+miasto,Starogard Gdański,pomorskie,42,407,"10,3",11,2,2026-12-15
+miasto,Zgierz,łódzkie,42,635,"6,6",15,0,2026-12-15
+miasto,Racibórz,śląskie,42,644,"6,5",18,4,2026-12-15
+miasto,Kobyłka,mazowieckie,41,401,"10,2",11,1,2026-12-15
+miasto,Bolesławiec,dolnośląskie,41,537,"7,6",11,1,2026-12-15
+miasto,Łazy,mazowieckie,41,294,"13,9",4,0,2026-12-15
+miasto,Mińsk Mazowiecki,mazowieckie,41,520,"7,9",18,4,2026-12-15
+miasto,Zakopane,małopolskie,41,570,"7,2",11,3,2026-12-15
+miasto,Czechowice-Dziedzice,śląskie,40,532,"7,5",11,3,2026-12-15
+miasto,Komorniki,wielkopolskie,40,448,"8,9",9,1,2026-12-15
+miasto,Września,wielkopolskie,40,511,"7,8",19,2,2026-12-15
+miasto,Konstantynów Łódzki,łódzkie,40,353,"11,3",7,0,2026-12-15
+miasto,Ełk,warmińsko-mazurskie,39,463,"8,4",14,1,2026-12-15
+miasto,Raszyn,mazowieckie,39,638,"6,1",6,2,2026-12-15
+miasto,Niepołomice,małopolskie,39,385,"10,1",12,0,2026-12-15
+miasto,Ostrołęka,mazowieckie,39,607,"6,4",24,1,2026-12-15
+miasto,Zawiercie,śląskie,39,460,"8,5",8,3,2026-12-15
+miasto,Wejherowo,pomorskie,38,583,"6,5",23,1,2026-12-15
+miasto,Myślenice,małopolskie,38,495,"7,7",16,1,2026-12-15
+miasto,Krzemienica,pomorskie,38,41,"92,7",0,0,2026-12-15
+miasto,Łomża,podlaskie,37,556,"6,7",15,1,2026-12-15
+miasto,Jastrzębie-Zdrój,śląskie,37,512,"7,2",15,0,2026-12-15
+miasto,Środa Wielkopolska,wielkopolskie,37,420,"8,8",9,3,2026-12-15
+miasto,Łańcut,podkarpackie,36,320,"11,2",4,4,2026-12-15
+miasto,Bielany Wrocławskie,dolnośląskie,36,553,"6,5",8,0,2026-12-15
+miasto,Kartuzy,pomorskie,35,305,"11,5",4,2,2026-12-15
+miasto,Zamość,lubelskie,35,604,"5,8",13,1,2026-12-15
+miasto,Jarocin,wielkopolskie,35,476,"7,4",11,2,2026-12-15
+miasto,Aleksandrów Łódzki,łódzkie,34,285,"11,9",7,0,2026-12-15
+miasto,Mosina,wielkopolskie,34,314,"10,8",5,1,2026-12-15
+miasto,Nowy Targ,małopolskie,34,480,"7,1",26,2,2026-12-15
+miasto,Olkusz,małopolskie,34,478,"7,1",8,3,2026-12-15
+miasto,Brzeg,opolskie,33,350,"9,4",6,1,2026-12-15
+miasto,Radomsko,łódzkie,33,505,"6,5",14,3,2026-12-15
+miasto,Sochaczew,mazowieckie,33,388,"8,5",17,0,2026-12-15
+miasto,Ciechanów,mazowieckie,33,368,"9,0",13,0,2026-12-15
+miasto,Ożarów Mazowiecki,mazowieckie,33,377,"8,8",6,0,2026-12-15
+miasto,Kraśnik,lubelskie,32,334,"9,6",12,0,2026-12-15
+miasto,Starachowice,świętokrzyskie,32,428,"7,5",13,3,2026-12-15
+miasto,Świnoujście,zachodniopomorskie,32,420,"7,6",17,4,2026-12-15
+miasto,Bełchatów,łódzkie,31,419,"7,4",12,3,2026-12-15
+miasto,Pszczyna,śląskie,31,600,"5,2",23,2,2026-12-15
+miasto,Jarosław,podkarpackie,31,478,"6,5",2,1,2026-12-15
+miasto,Skarżysko-Kamienna,świętokrzyskie,30,354,"8,5",19,0,2026-12-15
+miasto,Żywiec,śląskie,30,496,"6,0",17,5,2026-12-15
+miasto,Stalowa Wola,podkarpackie,30,598,"5,0",14,4,2026-12-15
+miasto,Krotoszyn,wielkopolskie,30,395,"7,6",8,0,2026-12-15
+miasto,Skórzewo,wielkopolskie,30,341,"8,8",11,0,2026-12-15
+miasto,Dzierżoniów,dolnośląskie,30,427,"7,0",6,0,2026-12-15
+miasto,Turek,wielkopolskie,29,312,"9,3",10,3,2026-12-15
+miasto,Brodnica,kujawsko-pomorskie,29,384,"7,6",17,0,2026-12-15
+miasto,Chojnice,pomorskie,29,427,"6,8",13,0,2026-12-15
+miasto,Tarnowo Podgórne,wielkopolskie,29,320,"9,1",5,0,2026-12-15
+miasto,Zduńska Wola,łódzkie,29,330,"8,8",13,1,2026-12-15
+miasto,Szczecinek,zachodniopomorskie,29,322,"9,0",9,4,2026-12-15
+miasto,Wyszków,mazowieckie,29,347,"8,4",8,0,2026-12-15
+miasto,Radzymin,mazowieckie,29,392,"7,4",7,0,2026-12-15
+miasto,Nowa Sól,lubuskie,28,434,"6,5",13,1,2026-12-15
+miasto,Łuków,lubelskie,28,339,"8,3",8,0,2026-12-15
+miasto,Kutno,łódzkie,28,410,"6,8",10,2,2026-12-15
+miasto,Chwaszczyno,pomorskie,28,289,"9,7",5,0,2026-12-15
+miasto,Piastów,mazowieckie,28,444,"6,3",6,1,2026-12-15
+miasto,Swadzim,wielkopolskie,28,140,"20,0",3,0,2026-12-15
+miasto,Międzyrzecz,lubuskie,28,231,"12,1",2,3,2026-12-15
+miasto,Skrzeszew,mazowieckie,28,164,"17,1",0,0,2026-12-15
+miasto,Grodzisk Wielkopolski,wielkopolskie,27,240,"11,2",6,1,2026-12-15
+miasto,Oborniki,wielkopolskie,27,286,"9,4",11,0,2026-12-15
+miasto,Rawicz,wielkopolskie,27,291,"9,3",9,2,2026-12-15
+miasto,Kiełczów,dolnośląskie,27,249,"10,8",7,1,2026-12-15
+miasto,Klewki,warmińsko-mazurskie,27,51,"52,9",1,0,2026-12-15
+miasto,Ostróda,warmińsko-mazurskie,26,227,"11,5",12,2,2026-12-15
+miasto,Myszków,śląskie,26,327,"8,0",9,2,2026-12-15
+miasto,Wadowice,małopolskie,25,322,"7,8",13,1,2026-12-15
+miasto,Zielonka,mazowieckie,25,348,"7,2",8,0,2026-12-15
+miasto,Goleniów,zachodniopomorskie,25,267,"9,4",7,0,2026-12-15
+miasto,Wola Zaradzyńska,łódzkie,25,109,"22,9",3,0,2026-12-15
+miasto,Augustów,podlaskie,24,272,"8,8",12,1,2026-12-15
+miasto,Plewiska,wielkopolskie,24,356,"6,7",4,1,2026-12-15
+miasto,Przeźmierowo,wielkopolskie,24,352,"6,8",9,2,2026-12-15
+miasto,Świecie,kujawsko-pomorskie,24,285,"8,4",4,1,2026-12-15
+miasto,Głogów Małopolski,podkarpackie,24,226,"10,6",5,2,2026-12-15
+miasto,Tarnobrzeg,podkarpackie,23,345,"6,7",10,0,2026-12-15
+miasto,Świętochłowice,śląskie,23,381,"6,0",16,3,2026-12-15
+miasto,Szamotuły,wielkopolskie,23,237,"9,7",11,1,2026-12-15
+miasto,Ustroń,śląskie,23,341,"6,7",3,2,2026-12-15
+miasto,Wieluń,łódzkie,23,335,"6,9",8,2,2026-12-15
+miasto,Słubice,lubuskie,23,410,"5,6",14,2,2026-12-15
+miasto,Police,zachodniopomorskie,23,263,"8,7",5,1,2026-12-15
+miasto,Kłodzko,dolnośląskie,23,305,"7,5",1,1,2026-12-15
+miasto,Siechnice,dolnośląskie,23,247,"9,3",0,1,2026-12-15
+miasto,Mrągowo,warmińsko-mazurskie,23,291,"7,9",10,0,2026-12-15
+miasto,Zgorzelec,dolnośląskie,23,489,"4,7",6,0,2026-12-15
+miasto,Warka,mazowieckie,23,143,"16,1",3,0,2026-12-15
+miasto,Kokoszkowy,pomorskie,23,38,"60,5",1,0,2026-12-15
+miasto,Kwidzyn,pomorskie,22,332,"6,6",10,0,2026-12-15
+miasto,Oława,dolnośląskie,22,438,"5,0",6,1,2026-12-15
+miasto,Jasło,podkarpackie,22,350,"6,3",13,5,2026-12-15
+miasto,Straszyn,pomorskie,22,245,"9,0",5,0,2026-12-15
+miasto,Rzgów,łódzkie,22,350,"6,3",5,0,2026-12-15
+miasto,Lubliniec,śląskie,22,334,"6,6",7,1,2026-12-15
+miasto,Smolec,dolnośląskie,22,272,"8,1",7,0,2026-12-15
+miasto,Ostrowiec Świętokrzyski,świętokrzyskie,21,474,"4,4",24,10,2026-12-15
+miasto,Żary,lubuskie,21,382,"5,5",16,2,2026-12-15
+miasto,Malbork,pomorskie,21,267,"7,9",10,0,2026-12-15
+miasto,Lubań,dolnośląskie,21,199,"10,6",1,0,2026-12-15
+miasto,Lębork,pomorskie,21,260,"8,1",6,3,2026-12-15
+miasto,Śrem,wielkopolskie,21,388,"5,4",10,1,2026-12-15
+miasto,Chrzanów,małopolskie,21,394,"5,3",15,5,2026-12-15
+miasto,Zabierzów,małopolskie,21,251,"8,4",6,4,2026-12-15
+miasto,Bielawa,dolnośląskie,21,240,"8,8",6,1,2026-12-15
+miasto,Nadarzyn,mazowieckie,21,268,"7,8",2,3,2026-12-15
+miasto,Łaziska Górne,śląskie,21,234,"9,0",4,1,2026-12-15
+miasto,Przeworsk,podkarpackie,21,231,"9,1",1,1,2026-12-15
+miasto,Pleszew,wielkopolskie,21,196,"10,7",6,2,2026-12-15
+miasto,Ścięgny,dolnośląskie,21,23,"91,3",0,0,2026-12-15
+miasto,Wągrowiec,wielkopolskie,20,327,"6,1",7,3,2026-12-15
+miasto,Kępno,wielkopolskie,20,222,"9,0",5,0,2026-12-15
+miasto,Sulejówek,mazowieckie,20,356,"5,6",8,2,2026-12-15
+miasto,Biłgoraj,lubelskie,20,258,"7,8",10,1,2026-12-15
+miasto,Góra Kalwaria,mazowieckie,20,252,"7,9",1,1,2026-12-15
+miasto,Lesznowola,mazowieckie,20,198,"10,1",1,0,2026-12-15
