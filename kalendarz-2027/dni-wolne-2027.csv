@@ -1,0 +1,15 @@
+data,dzien_tygodnia,nazwa,obniza_wymiar_czasu_pracy,uwagi
+2027-01-01,piątek,Nowy Rok,tak,
+2027-01-06,środa,Święto Trzech Króli,tak,
+2027-03-28,niedziela,Wielkanoc,nie,święto w niedzielę – nie obniża wymiaru
+2027-03-29,poniedziałek,Poniedziałek Wielkanocny,tak,
+2027-05-01,sobota,Święto Państwowe (1 maja),tak,święto w sobotę – pracodawca wyznacza inny dzień wolny (art. 130 § 2 KP)
+2027-05-03,poniedziałek,Święto Narodowe Trzeciego Maja,tak,
+2027-05-16,niedziela,Zielone Świątki (Zesłanie Ducha Świętego),nie,święto w niedzielę – nie obniża wymiaru
+2027-05-27,czwartek,Boże Ciało,tak,
+2027-08-15,niedziela,Wniebowzięcie Najświętszej Maryi Panny,nie,święto w niedzielę – nie obniża wymiaru
+2027-11-01,poniedziałek,Wszystkich Świętych,tak,
+2027-11-11,czwartek,Narodowe Święto Niepodległości,tak,
+2027-12-24,piątek,Wigilia Bożego Narodzenia,tak,
+2027-12-25,sobota,Boże Narodzenie (pierwszy dzień),tak,święto w sobotę – pracodawca wyznacza inny dzień wolny (art. 130 § 2 KP)
+2027-12-26,niedziela,Boże Narodzenie (drugi dzień),nie,święto w niedzielę – nie obniża wymiaru
